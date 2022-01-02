@@ -5,10 +5,7 @@
 >* **武器**
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_armed/iron_sword.png) [[銅柄鐵劍]]
 >* **防具**
->>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_helmet.png) [[銅鑄鐵製頭盔]]
->>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_chestplate.png) [[銅鑄鐵製胸甲]]
->>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_leggings.png) [[銅鑄鐵製護腿]]
->>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_boots.png) [[銅鑄鐵製靴子]]
+>>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_helmet.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_chestplate.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_leggings.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_welded/iron_boots.png) [[銅鑄鐵製盔甲]]
 >* **工具**
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_armed/iron_axe.png) [[銅柄鐵斧]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_armed/iron_hoe.png) [[銅柄鐵鋤]]
