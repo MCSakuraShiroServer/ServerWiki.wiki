@@ -7,6 +7,8 @@
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_armed/iron_sword.png) [[銅柄鐵劍]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/diamond_sword.png) [[紫晶鑽石劍]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/netherite_sword.png) [[紫晶獄髓劍]]
+>>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/ghost_sword.png) [[幽靈劍]]
+>>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/vampire_sword.png) [[血魔短劍]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/absolute_excalibur.png) [[絕對王劍The Excalibur]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/christmas_sword.png) [[2021聖誕限定鋒利19]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/operator_tool/zero_sword.png) [[零之劍]]
