@@ -37,11 +37,11 @@
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/netherite_pickaxe.png" width="32"/> [[紫晶獄髓鎬]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/netherite_shovel.png" width="32"/> [[紫晶獄髓鏟]]
 >* **道具**
->>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_50.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_1000.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_10000.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100000.png" width="32"/> [[鈔票]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/reverse_amulet.png" width="32"/> [[反轉符咒]]
+>>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_50.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_1000.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_10000.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100000.png" width="32"/> [[鈔票]]
 >* **材料**
+>>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/reverse_core.png" width="32"/> [[反轉核心]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_nugget.png" width="32"/> [[宇航鐵粒]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_ingot.png" width="32"/> [[宇航鐵錠]]
->>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/reverse_core.png" width="32"/> [[反轉核心]]
 * ### [[生物]]
 * ### [[裝飾物]]
