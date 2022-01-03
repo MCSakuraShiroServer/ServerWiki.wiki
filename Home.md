@@ -10,7 +10,7 @@
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/ghost_sword.png" width="32"/> [[幽靈劍]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/vampire_sword.png" width="32"/> [[血魔短劍]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/absolute_excalibur.png" width="32"/> [[絕對王劍The Excalibur]]
->>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/christmas_sword.png" width="32"/> [[2021聖誕限定鋒利19]]
+>>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/christmas_sword.png" width="32"/> [[2021聖誕限定鋒利一九]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/operator_tool/zero_sword.png" width="32"/> [[零之劍]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/operator_tool/zero_bow.png" width="32"/> [[零之弓]]
 >* **防具**
