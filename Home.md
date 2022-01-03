@@ -38,5 +38,7 @@
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/netherite_shovel.png) [[紫晶獄髓鏟]]
 >* **道具**
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_50.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_1000.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_10000.png)![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100000.png) [[鈔票]]
+>* **材料**
+>>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_ingot.png" width="16"/> [[宇航鐵錠]]
 * ### [[生物]]
 * ### [[裝飾物]]
