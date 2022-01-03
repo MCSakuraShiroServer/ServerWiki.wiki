@@ -3,7 +3,7 @@
 ## 目錄
 * ### [[物品]]
 >* **武器**
->>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_sword.png) [[宇航鐵劍]]
+>>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_sword.png" width="16"/> [[宇航鐵劍]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/copper_armed/iron_sword.png) [[銅柄鐵劍]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/diamond_sword.png) [[紫晶鑽石劍]]
 >>* ![](https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/netherite_sword.png) [[紫晶獄髓劍]]
