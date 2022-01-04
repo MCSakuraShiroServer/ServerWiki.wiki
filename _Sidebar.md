@@ -17,7 +17,7 @@
     <b>特性</b>
     <blockquote>
         <li>[[方塊列表]]</li>
-        <li>[[物品列表]]</li>
+        <li>[[物品列表]]
         <blockquote>
             <li>[[武器|物品列表#武器]]</li>
             <li>[[盾牌|物品列表#盾牌]]</li>
@@ -25,7 +25,7 @@
             <li>[[道具|物品列表#道具]]</li>
             <li>[[食物|物品列表#食物]]</li>
             <li>[[素材|物品列表#素材]]</li>
-        </blockquote>
+        </blockquote></li>
         <li>[[生物列表]]</li>
         <li>[[裝飾物列表]]</li>
     </blockquote>
