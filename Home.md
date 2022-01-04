@@ -38,6 +38,7 @@
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/amethyst_armed/netherite_shovel.png" width="32"/> [[紫晶獄髓鏟]]
 >* **道具**
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/reverse_amulet.png" width="32"/> [[反轉符咒]]
+>>* <img src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/9/9e/Lodestone_Compass_JE2_BE2.gif/revision/latest/scale-to-width-down/32?cb=20201126134612" width="32"/> [[反轉符咒]]
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_50.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_1000.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_10000.png" width="32"/><img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_shiro/ticket_100000.png" width="32"/> [[鈔票]]
 >* **材料**
 >>* <img src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/other/reverse_core.png" width="32"/> [[反轉核心]]
