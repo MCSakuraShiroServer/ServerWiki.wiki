@@ -3,7 +3,7 @@
     <b>資訊</b>
     <blockquote>
         <li>[[本服簡介]]</li>
-        <li>[[伺服器地圖]]</li>
+        <li><a href="https://github.com/new1271/SakuraShiroWiki/raw/main/sakura_shiro/map.png">伺服器地圖</a></li>
         <li>[[櫻之城史]]</li>
         <li>[[團隊列表]]</li>
     </blockquote>
