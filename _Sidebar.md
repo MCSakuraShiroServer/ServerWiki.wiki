@@ -1,4 +1,17 @@
 <li>
+    <b>資訊</b>
+    <blockquote>
+        <li>[[本服簡介]]</li>
+        <li>[[櫻之城史]]</li>
+        <li>[[團隊列表]]</li>
+    </blockquote>
+</li>
+<li>
+    <b>教程</b>
+    <blockquote>
+    </blockquote>
+</li>
+<li>
     <b>特性</b>
     <blockquote>
         <li>[[方塊列表]]</li>
