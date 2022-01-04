@@ -51,5 +51,6 @@
 >>* <img loading="eager" src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/more_mobs/shadow_pearl.gif" width="32"/> [[暗影珍珠]]
 >>* <img loading="eager" src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_nugget.png" width="32"/> [[宇航鐵粒]]
 >>* <img loading="eager" src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_ingot.png" width="32"/> [[宇航鐵錠]]
+>>* <img loading="eager" src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_block.png" width="32"/> [[宇航鐵方塊]]
 * ### [[生物]]
 * ### [[裝飾物]]
