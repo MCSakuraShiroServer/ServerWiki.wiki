@@ -2,6 +2,9 @@
 
 ## 目錄
 * ### [[方塊]]
+>* <img loading="eager" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/4/49/Furnace_JE3_BE2.png/revision/latest/scale-to-width-down/32?cb=20200716010422" width="32"/> [[太陽能熔爐]]
+>* <img loading="eager" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/a/a8/Blast_Furnace_JE1_BE1.png/revision/latest/scale-to-width-down/32?cb=20200716005522" width="32"/> [[太陽能高爐]]
+>* <img loading="eager" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/0/00/Smoker_JE2_BE2.png/revision/latest/scale-to-width-down/32?cb=20210424063039" width="32"/> [[太陽能煙燻爐]]
 * ### [[物品]]
 >* **武器**
 >>* <img loading="eager" src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_sword.png" width="32"/> [[宇航鐵劍]]
