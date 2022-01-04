@@ -28,7 +28,6 @@
                 <li>[[素材|物品列表#素材]]</li>
             </blockquote>
         </details>
-        </li>
         <li>[[生物列表]]</li>
         <li>[[裝飾物列表]]</li>
     </blockquote>
