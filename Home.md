@@ -1,6 +1,8 @@
 歡迎來到櫻之城的 Wiki!<br/>
 
 ## 目錄
+* ### [[介紹]]
+* ### [[教程]]
 * ### [[方塊]]
 >* <img loading="eager" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/4/49/Furnace_JE3_BE2.png/revision/latest/scale-to-width-down/32?cb=20200716010422" width="32"/> [[太陽能熔爐]]
 >* <img loading="eager" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/a/a8/Blast_Furnace_JE1_BE1.png/revision/latest/scale-to-width-down/32?cb=20200716005522" width="32"/> [[太陽能高爐]]
