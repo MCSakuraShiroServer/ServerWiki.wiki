@@ -1,4 +1,3 @@
-[[首頁|Home]]
 <li>
     <b>資訊</b>
     <blockquote>
