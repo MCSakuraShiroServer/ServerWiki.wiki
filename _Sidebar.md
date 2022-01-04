@@ -1,4 +1,4 @@
-<h4>[[首頁|Home]]</h4>
+<li><b>[[首頁|Home]]</b></li>
 <li>
     <b>資訊</b>
     <blockquote>
