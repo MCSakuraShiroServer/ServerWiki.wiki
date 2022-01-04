@@ -1,6 +1,7 @@
 歡迎來到櫻之城的 Wiki!<br/>
 
 ## 目錄
+* ### [[方塊]]
 * ### [[物品]]
 >* **武器**
 >>* <img loading="eager" src="https://raw.githubusercontent.com/new1271/SakuraShiroWiki/main/sakura_story/astronaut/iron_sword.png" width="32"/> [[宇航鐵劍]]
