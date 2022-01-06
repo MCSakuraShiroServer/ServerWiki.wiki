@@ -11,7 +11,7 @@
 <li>
     <b>教程</b>
     <blockquote>
-        <small> &emsp;&nbsp; Working in progress...</small>
+        <small> &emsp;&nbsp; <i>Working in progress...</i></small>
     </blockquote>
 </li>
 <li>
