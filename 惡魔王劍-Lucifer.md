@@ -7,7 +7,7 @@
         </tr>
         <tr>
             <th colspan="2">
-                <span><i>惡魔王劍</i>&ensp;Lucifer</span>
+                <span><b><i>惡魔王劍</b></i>&ensp;<i>Lucifer</i></span>
             </th>
         </tr>
     </thead>
@@ -63,4 +63,4 @@
         </tr>
     </tbody>
 </table>
-<b><i>惡魔王劍</i>&ensp;Lucifer</b> 是一把預附魔的戰鬥塔限定近戰武器，此物品無法被<a href="https://minecraft.fandom.com/zh/wiki/鐵砧">鐵砧</a>進行重命名、附魔等操作。
+<b><i>惡魔王劍</i>&ensp;<i>Lucifer</i></b> 是一把預附魔的戰鬥塔限定近戰武器，此物品無法被<a href="https://minecraft.fandom.com/zh/wiki/鐵砧">鐵砧</a>進行重命名、附魔等操作。
