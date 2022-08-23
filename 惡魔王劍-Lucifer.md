@@ -2,7 +2,7 @@
     <thead>
         <tr>
             <th colspan="2">
-                <img src=https://github.com/new1271/SakuraShiroWiki/raw/main/sakura_story/other/lucifer_sword.png width=128></img>
+                <img src=https://github.com/MCSakuraShiroServer/ServerWiki/raw/main/sakura_story/other/lucifer_sword.png width=128></img>
             </th>
         </tr>
         <tr>
