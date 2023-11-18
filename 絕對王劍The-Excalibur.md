@@ -21,7 +21,7 @@
             <td>
                 <span>31 ( </span>
                 <span>
-                    <img alt="♥" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200829145721"> 
+                    <img alt="♥" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/0/06/Heart_%28icon%29.png"> 
                 </span>
                 <span> × 15.5 )</span>
             </td>
@@ -39,12 +39,12 @@
             <td>2021 冬季限定Top level禮包 專屬物品<br/><i>-<br/>王者之劍</i></td>
         </tr>
         <tr>
-            <td><a href="https://minecraft.fandom.com/zh/wiki/%E7%89%A9%E5%93%81%E8%80%90%E4%B9%85" title="物品耐久">耐久度</a></td>
+            <td><a href="https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E8%80%90%E4%B9%85" title="物品耐久">耐久度</a></td>
             <td>2031</td>
         </tr>
         <tr>
             <td>原始物品 ID</td>
-            <td><a href="https://minecraft.fandom.com/zh/wiki/%E5%89%91">minecraft:netherite_sword</a></td>
+            <td><a href="https://zh.minecraft.wiki/w/%E5%89%91">minecraft:netherite_sword</a></td>
         </tr>
     </tbody>
 </table>
