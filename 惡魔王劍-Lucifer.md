@@ -21,7 +21,7 @@
             <td>
                 <span>21 ( </span>
                 <span>
-                    <img alt="♥" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/0/06/Heart_%28icon%29.png/revision/latest/scale-to-width-down/9?cb=20200829145721">
+                    <img alt="♥" src="https://static.wikia.nocookie.net/minecraft_zh_gamepedia/images/0/06/Heart_%28icon%29.png">
                 </span>
                 <span> × 10.5 )</span>
             </td>
@@ -50,12 +50,12 @@
                 </td>
         </tr>
         <tr>
-            <td><a href="https://minecraft.fandom.com/zh/wiki/%E7%89%A9%E5%93%81%E8%80%90%E4%B9%85" title="物品耐久">耐久度</a></td>
+            <td><a href="https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E8%80%90%E4%B9%85" title="物品耐久">耐久度</a></td>
             <td>2031</td>
         </tr>
         <tr>
             <td>原始物品 ID</td>
-            <td><a href="https://minecraft.fandom.com/zh/wiki/%E5%89%91">minecraft:netherite_sword</a></td>
+            <td><a href="https://zh.minecraft.wiki/w/%E5%89%91">minecraft:netherite_sword</a></td>
         </tr>
         <tr>
             <td>自定義物品 ID</td>
@@ -63,4 +63,4 @@
         </tr>
     </tbody>
 </table>
-<b><i>惡魔王劍</i>&ensp;<i>Lucifer</i></b> 是一把預附魔的戰鬥塔限定近戰武器，此物品無法被<a href="https://minecraft.fandom.com/zh/wiki/鐵砧">鐵砧</a>進行重命名、附魔等操作。
+<b><i>惡魔王劍</i>&ensp;<i>Lucifer</i></b> 是一把預附魔的戰鬥塔限定近戰武器，此物品無法被<a href="https://zh.minecraft.wiki/w/鐵砧">鐵砧</a>進行重命名、附魔等操作。
