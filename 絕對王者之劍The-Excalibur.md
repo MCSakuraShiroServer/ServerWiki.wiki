@@ -52,4 +52,4 @@
         </tr>
     </tbody>
 </table>
-<b>絕對王劍The Excalibur</b>是一把預附魔的禮包近戰武器。
+<b>絕對王者之劍The Excalibur</b>是一把預附魔的禮包近戰武器。
