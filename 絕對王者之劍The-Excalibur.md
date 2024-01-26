@@ -46,6 +46,10 @@
             <td>原始物品 ID</td>
             <td><a href="https://zh.minecraft.wiki/w/%E5%89%91">minecraft:netherite_sword</a></td>
         </tr>
+        <tr>
+            <td>自定義物品 ID</td>
+            <td>sakura_story:the_excalibur_blessed</td>
+        </tr>
     </tbody>
 </table>
 <b>絕對王劍The Excalibur</b>是一把預附魔的禮包近戰武器。
