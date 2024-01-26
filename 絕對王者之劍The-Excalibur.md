@@ -2,12 +2,12 @@
     <thead>
         <tr>
             <th colspan="2">
-                <img src=https://github.com/MCSakuraShiroServer/ServerWiki/raw/main/sakura_shiro/absolute_excalibur.png width=128></img>
+                <img src=https://github.com/MCSakuraShiroServer/ServerWiki/raw/main/sakura_shiro/3d/absolute_excalibur.png width=128></img>
             </th>
         </tr>
         <tr>
             <th colspan="2">
-                <span>絕對王劍The Excalibur</span>
+                <span>絕對王者之劍The Excalibur</span>
             </th>
         </tr>
     </thead>
